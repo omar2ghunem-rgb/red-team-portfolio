@@ -2,9 +2,8 @@
 
 > Offensive Security | Web Penetration Testing | Red Team Operations
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20Ghunem-blue?style=flat&logo=linkedin)]([[https://linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/omar-ghunem-202a40398/)](https://www.linkedin.com/in/omar-ghunem-202a40398/))
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-red?style=flat&logo=tryhackme)]([[https://tryhackme.com/p/YOUR-THM-USERNAME](https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d)](https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d))
-[![PortSwigger](https://img.shields.io/badge/PortSwigger-Academy-orange?style=flat)](https://portswigger.net/users/YOUR-PORTSWIGGER-USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20Ghunem-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/omar-ghunem-202a40398/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-omar2ghunem-red?style=flat&logo=tryhackme)](https://tryhackme.com/p/omar2ghunem)
 [![Email](https://img.shields.io/badge/Email-omar2ghunem@gmail.com-green?style=flat&logo=gmail)](mailto:omar2ghunem@gmail.com)
 
 ---
@@ -70,9 +69,8 @@ This repository is my **living portfolio**: real lab reports, writeups, and red 
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [(https://www.linkedin.com/in/omar-ghunem-202a40398/)]((https://www.linkedin.com/in/omar-ghunem-202a40398/))
-- **TryHackMe:** [(https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d)]((https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d))
-- **PortSwigger:** [portswigger.net/users/YOUR-PORTSWIGGER-USERNAME](https://portswigger.net/users/YOUR-PORTSWIGGER-USERNAME)
+- **LinkedIn:** [linkedin.com/in/omar-ghunem-202a40398](https://www.linkedin.com/in/omar-ghunem-202a40398/)
+- **TryHackMe:** [tryhackme.com/p/omar2ghunem](https://tryhackme.com/p/omar2ghunem)
 - **Email:** omar2ghunem@gmail.com
 
 ---
