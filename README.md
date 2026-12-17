@@ -70,8 +70,8 @@ This repository is my **living portfolio**: real lab reports, writeups, and red 
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [[linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/omar-ghunem-202a40398/)]([https://linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/omar-ghunem-202a40398/))
-- **TryHackMe:** [[tryhackme.com/p/YOUR-THM-USERNAME](https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d)]([https://tryhackme.com/p/YOUR-THM-USERNAME](https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d))
+- **LinkedIn:** [(https://www.linkedin.com/in/omar-ghunem-202a40398/)]((https://www.linkedin.com/in/omar-ghunem-202a40398/))
+- **TryHackMe:** [(https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d)]((https://tryhackme.com/p/omar2ghunem?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=eeb731a0c457&utm_source=copy&share_date=2026-12-17&sharerId=69dc72862b90cd331936687d))
 - **PortSwigger:** [portswigger.net/users/YOUR-PORTSWIGGER-USERNAME](https://portswigger.net/users/YOUR-PORTSWIGGER-USERNAME)
 - **Email:** omar2ghunem@gmail.com
 
