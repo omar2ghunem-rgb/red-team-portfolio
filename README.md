@@ -1,6 +1,6 @@
 # Omar Ghunem — Red Team Portfolio
 
-> Offensive Security | Web Penetration Testing | Red Team Operations
+> Offensive Security | Web Penetration Testing | Red Team Operations | OSINT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20Ghunem-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/omar-ghunem-202a40398/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-omar2ghunem-red?style=flat&logo=tryhackme)](https://tryhackme.com/p/omar2ghunem)
@@ -10,9 +10,9 @@
 
 ## 👋 About Me
 
-I'm an offensive security-minded cybersecurity graduate with hands-on experience in **web application penetration testing**, **network exploitation**, and **red team simulations**. I focus on simulating full attack lifecycles — from reconnaissance to post-exploitation — and translating technical findings into clear, risk-based remediation.
+I'm an offensive security-minded cybersecurity graduate with hands-on experience in **web application penetration testing**, **network exploitation**, **OSINT investigations**, and **red team simulations**. I focus on simulating full attack lifecycles — from reconnaissance to post-exploitation — and translating technical findings into clear, risk-based remediation.
 
-This repository is my **living portfolio**: real lab reports, writeups, and red team exercises that demonstrate how I think, work, and document.
+This repository is my **living portfolio**: real lab reports, custom tools, OSINT investigations, and red team exercises that demonstrate how I think, work, and document.
 
 ---
 
@@ -22,14 +22,16 @@ This repository is my **living portfolio**: real lab reports, writeups, and red 
 |--------|-------------|--------|
 | [`01-web-application-pentest/`](./01-web-application-pentest/) | Full black-box pentest of a B2B digital wallet platform (8 vulnerabilities) | ✅ Complete |
 | [`02-red-team-simulation/`](./02-red-team-simulation/) | Phishing simulation & client-side attack scenario (Red Team exercise) | ✅ Complete |
-| [`03-training-labs/`](./03-training-labs/) | Foundational training labs (network & OS exploitation) | ✅ Complete |
-| [`04-thm-writeups/`](./04-thm-writeups/) | TryHackMe & Hack The Box writeups | 🔄 In Progress |
+| [`03-osint-investigations/`](./03-osint-investigations/) | OSINT investigations: geolocation, video verification, AI detection | ✅ Complete |
+| [`04-tools/`](./04-tools/) | RedRecon v3.2 — custom OSINT & passive reconnaissance framework (22 modules) | ✅ Complete |
+| [`05-training-labs/`](./05-training-labs/) | Foundational training labs: Tomcat exploitation, DHCP starvation | ✅ Complete |
+| [`06-thm-writeups/`](./06-thm-writeups/) | TryHackMe & Hack The Box writeups | 🔄 In Progress |
 
 ---
 
-## 🎯 Featured Report
+## 🎯 Featured Reports
 
-### NexaPay — Web Application Penetration Test
+### 1. NexaPay — Web Application Penetration Test
 **Target:** B2B Digital Wallet Platform (Lab Environment)  
 **Type:** Black-Box Web Application Pentest  
 **Result:** 8 vulnerabilities identified across authentication, authorization, business logic, and JWT security.
@@ -45,15 +47,61 @@ This repository is my **living portfolio**: real lab reports, writeups, and red 
 
 ---
 
+### 2. OSINT Investigation Report
+**Type:** Multi-source OSINT Investigation  
+**Techniques:** Audio analysis (Audacity), satellite imagery (Planet.com), reverse image search (Yandex), AI content detection (SynthID), geolocation (Google Earth Pro).
+
+**Investigations:**
+- Explosion distance estimation via sound delay analysis
+- Migrant boat video verification & geolocation
+- Houthi strike geolocation & date verification
+- Company-criminal link via reverse image & registry lookup
+- Person identification via reverse image search
+- AI-generated video detection using SynthID
+
+📄 **[Read Full Report →](./03-osint-investigations/osint-investigation-report.md)**
+
+---
+
+### 3. RedRecon v3.2 — Custom OSINT & Reconnaissance Tool
+**Type:** Custom Tool Development (Python, 22 modules)  
+**Purpose:** Consolidates fragmented OSINT workflow into a single CLI with interactive HTML reporting.
+
+**Key Features:**
+- 22 reconnaissance modules (DNS, subdomains, tech fingerprinting, WAF, CVE mapping, GitHub OSINT, etc.)
+- Concurrent execution with asyncio
+- Interactive HTML reports (Jinja2 + Chart.js)
+- Diff mode against previous scans
+- MITRE ATT&CK mapping
+- Cloudflare bypass (curl_cffi)
+
+📄 **[Read Full Report →](./04-tools/redrecon-v3.2.md)**
+
+---
+
+### 4. Phishing Simulation — Red Team Exercise
+**Type:** Client-Side Attack / Social Engineering Simulation  
+**Scenario:** Phishing campaign targeting a game producer during pre-launch phase.
+
+**Key Elements:**
+- Target selection & justification (role analysis)
+- Pretext development (security alert scenario)
+- Execution (GoPhish + Metasploit)
+- Results & lessons learned
+
+📄 **[Read Full Report →](./02-red-team-simulation/phishing-simulation.md)**
+
+---
+
 ## 🛠️ Skills & Tools
 
-**Penetration Testing:** Burp Suite · Nmap · Metasploit · Wireshark · ffuf · curl  
+**Penetration Testing:** Burp Suite · Nmap · Metasploit · Wireshark · ffuf · curl · Scapy  
 **Red Team:** Active Directory Attacks · BloodHound · Kerberoasting · Pass-the-Hash · Lateral Movement · Privilege Escalation  
 **Web Security:** OWASP Top 10 · SQLi · XSS · IDOR · Access Control · Business Logic · File Upload · Race Conditions · WebSockets · CSRF · Open Redirect  
 **Client-Side Attacks:** GoPhish · Social Engineering · Metasploit  
-**OSINT:** Maltego · SpiderFoot · Recon-ng · SOCMINT · V-HUMINT  
+**OSINT:** Maltego · SpiderFoot · Recon-ng · Yandex Images · Google Earth Pro · Planet.com · SynthID · Audacity  
 **Programming:** Python · Bash · C++  
-**Networking:** TCP/IP · OSI Model · Packet Tracer · EVE-NG  
+**Networking:** TCP/IP · OSI Model · Packet Tracer · EVE-NG · DHCP  
 **OS:** Windows · Linux  
 
 ---
