@@ -1,5 +1,4 @@
 <div align="center">
-<img src="docs/images/cyberpedia-logo.png" width="140" alt="Cyberpedia logo" />
 
 # Technical Report: Implementation of a DHCP Starvation Attack
 
