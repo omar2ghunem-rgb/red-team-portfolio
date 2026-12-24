@@ -59,7 +59,7 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 - Person identification via reverse image search
 - AI-generated video detection using SynthID
 
-📄 **[Read Full Report →](./03-osint-investigations/osint-investigation-report.md)**
+📄 **[Read Full Report →](./03-osint-investigations/osint-report-omar-ghunem/OSINT-Report-Omar-Ghunem.md)**
 
 ---
 
@@ -75,7 +75,7 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 - MITRE ATT&CK mapping
 - Cloudflare bypass (curl_cffi)
 
-📄 **[Read Full Report →](./04-tools/redrecon-v3.2.md)**
+📄 **[Read Full Report →](./04-tools/RedRecon/README.md)**
 
 ---
 
@@ -89,7 +89,7 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 - Execution (GoPhish + Metasploit)
 - Results & lessons learned
 
-📄 **[Read Full Report →](./02-red-team-simulation/phishing-simulation.md)**
+📄 **[Read Full Report →](./02-red-team-simulation/nexavolt-client-side-attack-report)**
 
 ---
 
