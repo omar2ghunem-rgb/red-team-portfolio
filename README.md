@@ -43,7 +43,7 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 - JWT Algorithm Confusion (RS256 → HS256)
 - Business Logic Flaws (Promo code reuse, negative amount transfer, payout bypass)
 
-📄 **[Read Full Report →](.01-web-application-pentest/NexaPay-Penetration-Testing-Report.md)**
+📄 **[Read Full Report →](./01-web-application-pentest/NexaPay-Penetration-Testing-Report.md)**
 
 ---
 
