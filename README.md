@@ -26,7 +26,7 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 | [`04-tools/`](./04-tools/) | RedRecon v3.2 — custom OSINT & passive reconnaissance framework (22 modules) | ✅ Complete |
 | [`05-training-labs/`](./05-training-labs/) | Foundational training labs: Tomcat exploitation, DHCP starvation | ✅ Complete |
 | [`06-thm-writeups/`](./06-thm-writeups/) | TryHackMe & Hack The Box writeups | 🔄 In Progress |
-
+| [`07-network-pentest/`](./07-network-pentest/) | Full network penetration test (Metasploitable 2 + Windows 10): SMB relay/NTLM attacks, EternalBlue, post-exploitation, firewall/IDS evasion | ✅ Complete |
 ---
 
 ## 🎯 Featured Reports
@@ -90,6 +90,20 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 - Results & lessons learned
 
 📄 **[Read Full Report →](./02-red-team-simulation/nexavolt-client-side-attack-report)**
+
+---
+### 5. Network Penetration Testing — Metasploitable 2 & Windows 10
+**Type:** End-to-End Network Penetration Test (Isolated Lab Environment)  
+**Scope:** Metasploitable 2 (Linux) + Windows 10 Enterprise — PTES-aligned methodology (recon → scanning → enumeration → exploitation → post-exploitation → cleanup)
+
+**Key Findings:**
+- Critical RCE vectors on Metasploitable 2 (vsFTPd backdoor, distccd command execution)
+- Windows 10 compromised via unpatched MS17-010 (EternalBlue) with SMB signing disabled
+- NTLMv2 hash capture via LLMNR/NBT-NS poisoning (Responder) + offline cracking (John the Ripper)
+- Post-exploitation via Evil-WinRM; privilege-escalation path identified (SeImpersonatePrivilege)
+- Nmap firewall/IDS evasion techniques: fragmentation, decoys, spoofed source port, timing control
+
+📄 **[Read Full Report →](./07-network-pentest/NetPentest-Omar-Ghunem.pdf)**
 
 ---
 
