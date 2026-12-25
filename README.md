@@ -103,7 +103,7 @@ This repository is my **living portfolio**: real lab reports, custom tools, OSIN
 - Post-exploitation via Evil-WinRM; privilege-escalation path identified (SeImpersonatePrivilege)
 - Nmap firewall/IDS evasion techniques: fragmentation, decoys, spoofed source port, timing control
 
-📄 **[Read Full Report →](./07-network-pentest/NetPentest-Omar-Ghunem.pdf)**
+📄 **[Read Full Report →](./07-network-pentest/NetPentest-Omar-Ghunem-md/NetPentest-Omar-Ghunem.md)**
 
 ---
 
